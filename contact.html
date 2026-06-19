@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Sneharsham Interiors</title>
+  <meta name="description"
+    content="Get in touch with Sneharsham Interiors to start your next luxury interior design project.">
+  <link rel="stylesheet" href="index.css">
+  <style>
+    .page-header {
+      padding: 12rem 0 6rem;
+      background-color: var(--color-surface);
+      text-align: center;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .page-title {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+    }
+
+    .contact-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6rem;
+      margin-top: 4rem;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .form-group label {
+      font-size: 0.875rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--color-text-muted);
+    }
+
+    .form-group input,
+    .form-group textarea {
+      padding: 1rem;
+      border: 1px solid var(--color-border);
+      background: var(--color-surface);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      transition: border-color var(--transition-fast);
+      color: var(--color-text);
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--color-accent);
+    }
+
+    .contact-info {
+      padding: 3rem;
+      background-color: var(--color-surface);
+      border: 1px solid var(--color-border);
+    }
+
+    .contact-info h3 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .info-item {
+      margin-bottom: 2rem;
+    }
+
+    .info-item h4 {
+      font-size: 1.1rem;
+      color: var(--color-accent);
+      margin-bottom: 0.5rem;
+      font-family: var(--font-sans);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .info-item p {
+      color: var(--color-text-muted);
+    }
+
+    .map-placeholder {
+      width: 100%;
+      height: 300px;
+      background-color: #E7E5E4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-text-muted);
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 768px) {
+      .page-header {
+        padding: 8rem 0 3rem;
+      }
+
+      .page-title {
+        font-size: 2.5rem;
+      }
+
+      .contact-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-top: 2rem;
+      }
+
+      .contact-info {
+        padding: 2rem;
+      }
+
+      .contact-info h3 {
+        font-size: 1.5rem;
+      }
+
+      .map-placeholder {
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="logo"><img src="assets/images/logo.png" alt="Sneharsham Interiors"></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <div class="dropdown">
+          <a href="#" class="dropbtn">Pages ▾</a>
+          <div class="dropdown-content">
+            <a href="team.html">Our Team</a>
+            <a href="feature.html">Features</a>
+            <a href="testimonial.html">Testimonials</a>
+            <a href="404.html">404 Error</a>
+          </div>
+        </div>
+        <a href="contact.html">Contact</a>
+      </div>
+      <button class="mobile-menu-btn">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container reveal">
+      <h1 class="page-title">Let's Connect</h1>
+      <p class="section-subtitle">Ready to transform your space? We'd love to hear about your vision.</p>
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="section container">
+    <div class="contact-container reveal">
+
+      <!-- Contact Form -->
+      <div>
+        <h3 style="font-size: 2rem; margin-bottom: 2rem; font-family: var(--font-serif);">Send us a message</h3>
+        <form class="contact-form" action="#" method="POST">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Jane Doe">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="jane@example.com">
+          </div>
+          <div class="form-group">
+            <label for="service">Interested Service</label>
+            <input type="text" id="service" name="service" placeholder="e.g. Residential Design">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required
+              placeholder="Tell us about your project..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">Submit Inquiry</button>
+        </form>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <div class="contact-info">
+          <h3>Our Studio</h3>
+          <div class="info-item">
+            <h4>Address</h4>
+            <p>Surat, Gujarat, India</p>
+          </div>
+          <div class="info-item">
+            <h4>Email</h4>
+            <p><a href="mailto:sneharsham@gmail.com">sneharsham@gmail.com</a></p>
+          </div>
+          <div class="info-item">
+            <h4>Phone</h4>
+            <p><a href="tel:+919157768168">+91 9157768168</a></p>
+          </div>
+          <div class="info-item">
+            <h4>Instagram</h4>
+            <p><a href="https://instagram.com/sneharsham.interiors" target="_blank">@sneharsham.interiors</a></p>
+          </div>
+          <div class="info-item">
+            <h4>Hours</h4>
+            <p>Monday - Friday: 9am - 6pm<br>Saturday &amp; Sunday: Closed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-logo"><img src="assets/images/logo.png" alt="Sneharsham Interiors"></a>
+          <p class="footer-text">Designing timeless, modern spaces that inspire and elevate everyday living.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="feature.html">Features</a></li>
+            <li><a href="testimonial.html">Testimonials</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Services</a></li>
+            <li><a href="projects.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="404.html">404 Demo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-links">
+            <li class="footer-text"><span class="icon">📍</span> Surat, Gujarat, India</li>
+            <li><a href="mailto:sneharsham@gmail.com"><span class="icon">✉️</span> sneharsham@gmail.com</a></li>
+            <li><a href="tel:+919157768168"><span class="icon">📞</span> +91 9157768168</a></li>
+            <li><a href="https://instagram.com/sneharsham.interiors" target="_blank"><span class="icon">📸</span>
+                @sneharsham.interiors</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sneharsham Interiors. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919157768168" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+      <path
+        d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5 1.128 6.744 3.046 9.378L1.054 31.29l6.118-1.958A15.906 15.906 0 0 0 16.004 32C24.826 32 32 24.822 32 16S24.826 0 16.004 0zm9.316 22.612c-.39 1.1-1.932 2.014-3.18 2.28-.854.18-1.968.324-5.722-1.23-4.804-1.988-7.896-6.862-8.136-7.18-.23-.318-1.932-2.572-1.932-4.904s1.222-3.476 1.656-3.952c.434-.476.948-.596 1.264-.596.316 0 .632.002.908.016.292.014.682-.11 1.068.814.39.94 1.33 3.25 1.446 3.486.118.236.196.512.04.826-.158.316-.236.512-.472.79-.236.276-.496.616-.71.826-.236.236-.482.49-.206.962.276.472 1.228 2.024 2.636 3.278 1.812 1.614 3.34 2.114 3.812 2.35.472.236.748.196 1.024-.118.276-.316 1.184-1.382 1.5-1.856.316-.476.632-.394 1.066-.236.434.158 2.746 1.294 3.218 1.53.472.236.788.354.906.55.118.196.118 1.132-.272 2.228z" />
+    </svg>
+  </a>
+</body>
+
+</html>

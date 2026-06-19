@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sneharsham Interiors | Professional Interior Design</title>
+  <meta name="description"
+    content="Sneharsham Interiors provides luxury, modern, and professional interior design services for residential and commercial spaces.">
+  <link rel="stylesheet" href="index.css">
+  <style>
+    /* Specific styles for index.html components */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 4rem;
+    }
+
+    .service-card {
+      background: var(--color-surface);
+      padding: 3rem 2rem;
+      text-align: center;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+      border: 1px solid var(--color-border);
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--color-accent);
+    }
+
+    .service-icon {
+      font-size: 2.5rem;
+      color: var(--color-accent);
+      margin-bottom: 1.5rem;
+    }
+
+    .service-title {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .service-desc {
+      color: var(--color-text-muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 2rem;
+    }
+
+    .project-card {
+      position: relative;
+      overflow: hidden;
+      group: project;
+    }
+
+    .project-img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      transition: transform var(--transition-slow);
+    }
+
+    .project-card:hover .project-img {
+      transform: scale(1.05);
+    }
+
+    .project-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      padding: 2rem;
+      background: linear-gradient(to top, rgba(28, 25, 23, 0.9), transparent);
+      color: #fff;
+      transform: translateY(20px);
+      opacity: 0;
+      transition: all var(--transition-fast);
+    }
+
+    .project-card:hover .project-overlay {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .project-title {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+      color: #fff;
+    }
+
+    .project-category {
+      color: var(--color-accent);
+      text-transform: uppercase;
+      font-size: 0.875rem;
+      letter-spacing: 1px;
+    }
+
+    .about-preview {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .about-preview-img {
+      width: 100%;
+      height: auto;
+      box-shadow: var(--shadow-md);
+    }
+
+    .about-preview-content h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .about-preview-content p {
+      color: var(--color-text-muted);
+      margin-bottom: 2rem;
+      font-size: 1.1rem;
+    }
+
+    @media (max-width: 768px) {
+      .about-preview {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .about-preview-content h2 {
+        font-size: 1.75rem;
+      }
+
+      .about-preview-content p {
+        font-size: 1rem;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+        margin-top: 2rem;
+      }
+
+      .service-card {
+        padding: 2rem 1.5rem;
+      }
+
+      .service-card:hover {
+        transform: none;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .project-img {
+        height: 280px;
+      }
+
+      .project-overlay {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo"><img src="assets/images/logo.png" alt="Sneharsham Interiors"></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <div class="dropdown">
+          <a href="#" class="dropbtn">Pages ▾</a>
+          <div class="dropdown-content">
+            <a href="team.html">Our Team</a>
+            <a href="feature.html">Features</a>
+            <a href="testimonial.html">Testimonials</a>
+            <a href="404.html">404 Error</a>
+          </div>
+        </div>
+        <a href="contact.html">Contact</a>
+      </div>
+      <button class="mobile-menu-btn">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="assets/images/hero1.png" alt="Luxury Interior Design" class="hero-bg">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Designing Spaces That Inspire.</h1>
+      <p class="hero-desc">Elevating your lifestyle through purposeful, luxurious, and timeless interior design.</p>
+      <a href="projects.html" class="btn btn-primary">View Portfolio</a>
+    </div>
+  </section>
+
+  <!-- About Preview -->
+  <section class="section container">
+    <div class="about-preview reveal">
+      <div class="about-preview-content">
+        <h2 class="text-accent">Our Philosophy</h2>
+        <p>At Sneharsham Interiors, we believe that your space should be a reflection of your personality and lifestyle.
+          Our award-winning team specializes in creating sophisticated, modern environments that blend aesthetics with
+          functionality.</p>
+        <p>With a focus on premium materials, spatial harmony, and lighting, we transform ordinary rooms into
+          extraordinary experiences.</p>
+        <a href="about.html" class="btn btn-outline">Learn More About Us</a>
+      </div>
+      <div class="about-img-wrapper">
+        <img src="assets/images/e1.png" alt="Interior Design Studio" class="about-preview-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" style="background-color: var(--color-surface);">
+    <div class="container reveal">
+      <h2 class="section-title">Our Expertise</h2>
+      <p class="section-subtitle">Comprehensive interior design services tailored to your unique needs.</p>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">✦</div>
+          <h3 class="service-title">Residential Design</h3>
+          <p class="service-desc">Transforming houses into luxurious homes tailored to your lifestyle and taste.</p>
+          <a href="services.html" class="text-accent" style="font-weight: 500;">Explore &rarr;</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">✦</div>
+          <h3 class="service-title">Commercial Spaces</h3>
+          <p class="service-desc">Creating inspiring and functional environments for modern businesses.</p>
+          <a href="services.html" class="text-accent" style="font-weight: 500;">Explore &rarr;</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">✦</div>
+          <h3 class="service-title">Space Planning</h3>
+          <p class="service-desc">Optimizing layouts for maximum efficiency, flow, and spatial harmony.</p>
+          <a href="services.html" class="text-accent" style="font-weight: 500;">Explore &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section class="section container reveal">
+    <h2 class="section-title">Featured Works</h2>
+    <p class="section-subtitle">A curated selection of our most stunning interior design transformations.</p>
+
+    <div class="projects-grid">
+      <a href="projects.html" class="project-card">
+        <img src="assets/images/h1.png" alt="Modern Kitchen" class="project-img">
+        <div class="project-overlay">
+          <div class="project-category">Residential</div>
+          <h3 class="project-title">The Minimalist Kitchen</h3>
+        </div>
+      </a>
+      <a href="projects.html" class="project-card">
+        <img src="assets/images/h2.png" alt="Luxury Bedroom" class="project-img">
+        <div class="project-overlay">
+          <div class="project-category">Residential</div>
+          <h3 class="project-title">Urban Serenity Bedroom</h3>
+        </div>
+      </a>
+      <a href="projects.html" class="project-card">
+        <img src="assets/images/h3.png" alt="Modern Bathroom" class="project-img">
+        <div class="project-overlay">
+          <div class="project-category">Residential</div>
+          <h3 class="project-title">Oasis Bathroom</h3>
+        </div>
+      </a>
+    </div>
+    <div style="text-align: center; margin-top: 3rem;">
+      <a href="projects.html" class="btn btn-outline">View All Projects</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-logo"><img src="assets/images/logo.png" alt="Sneharsham Interiors"></a>
+          <p class="footer-text">Designing timeless, modern spaces that inspire and elevate everyday living.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="feature.html">Features</a></li>
+            <li><a href="testimonial.html">Testimonials</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Services</a></li>
+            <li><a href="projects.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="404.html">404 Demo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-links">
+            <li class="footer-text"><span class="icon">📍</span> Surat, Gujarat, India</li>
+            <li><a href="mailto:sneharsham@gmail.com"><span class="icon">✉️</span> sneharsham@gmail.com</a></li>
+            <li><a href="tel:+919157768168"><span class="icon">📞</span> +91 9157768168</a></li>
+            <li><a href="https://instagram.com/sneharsham.interiors" target="_blank"><span class="icon">📸</span>
+                @sneharsham.interiors</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sneharsham Interiors. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919157768168" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+      <path
+        d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5 1.128 6.744 3.046 9.378L1.054 31.29l6.118-1.958A15.906 15.906 0 0 0 16.004 32C24.826 32 32 24.822 32 16S24.826 0 16.004 0zm9.316 22.612c-.39 1.1-1.932 2.014-3.18 2.28-.854.18-1.968.324-5.722-1.23-4.804-1.988-7.896-6.862-8.136-7.18-.23-.318-1.932-2.572-1.932-4.904s1.222-3.476 1.656-3.952c.434-.476.948-.596 1.264-.596.316 0 .632.002.908.016.292.014.682-.11 1.068.814.39.94 1.33 3.25 1.446 3.486.118.236.196.512.04.826-.158.316-.236.512-.472.79-.236.276-.496.616-.71.826-.236.236-.482.49-.206.962.276.472 1.228 2.024 2.636 3.278 1.812 1.614 3.34 2.114 3.812 2.35.472.236.748.196 1.024-.118.276-.316 1.184-1.382 1.5-1.856.316-.476.632-.394 1.066-.236.434.158 2.746 1.294 3.218 1.53.472.236.788.354.906.55.118.196.118 1.132-.272 2.228z" />
+    </svg>
+  </a>
+</body>
+
+</html>
